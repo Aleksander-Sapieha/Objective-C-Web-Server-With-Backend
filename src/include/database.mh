@@ -1,0 +1,14 @@
+__attribute__((objc_root_class))
+@interface Database
+
++ (int)open:(const char *)path;
++ (void)close;
+
++ (int)execute:(const char *)sql;
+
++ (int)addUser:(const char *)username
+       password:(const char *)password;
+
++ (void)printUsers;
+
+@end

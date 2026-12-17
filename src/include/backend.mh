@@ -1,0 +1,10 @@
+__attribute__((objc_root_class))
+@interface Backend
+
++ (int)handle:(int)client
+       method:(const char *)method
+         path:(const char *)path
+         body:(const char *)body
+   bodyLength:(size_t)bodyLength;
+
+@end
